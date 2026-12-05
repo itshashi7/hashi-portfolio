@@ -3,7 +3,7 @@ import data from "@/content/profile.json";
 export type Project = (typeof data.projects)[number] & {
   links: { repo?: string; demo?: string };
 };
-export type Category = "Full-stack" | "Frontend" | "Backend" | "Cloud" | "AI" | "Tools";
+export type Category = "Full-stack" | "Backend" | "Cloud" | "AI" | "Tools";
 
 export const profile = data;
 export const projects = data.projects as Project[];
@@ -23,6 +23,6 @@ export const resumeHref: string | null = isTodo(data.links.resume) ? null : asse
 export const mailto = (subject = "Role for Hashim") =>
   `mailto:${data.links.email}?subject=${encodeURIComponent(subject)}`;
 
-export const categories: Category[] = ["Full-stack", "Frontend", "Backend", "Cloud", "AI", "Tools"];
+export const categories: Category[] = ["Full-stack", "Backend", "Cloud", "AI", "Tools"];
 
 export const yearsLabel = (start: string, endLabel: string | null) => `${start.slice(0, 4)} – ${endLabel ?? ""}`.trim();

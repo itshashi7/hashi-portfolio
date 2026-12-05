@@ -74,8 +74,7 @@
       "year": "2026",
       "role": "Design and full-stack development",
       "categories": [
-        "Full-stack",
-        "Frontend"
+        "Full-stack"
       ],
       "tags": [
         "React",
@@ -129,39 +128,6 @@
         "outcome": "Event-driven processing decoupled services and improved resilience under load. TODO: add a measurable outcome you can share publicly (none is on the CV)."
       },
       "links": {}
-    },
-    {
-      "id": "portfolio",
-      "source": "Hashim, 2026-12-05 (not on the CV)",
-      "title": "This portfolio",
-      "headline": "An interactive site with animated demos, filters, light and dark mode, built to stay smooth and accessible.",
-      "type": "Personal project",
-      "year": "2026",
-      "role": "Design and development",
-      "categories": [
-        "Frontend"
-      ],
-      "tags": [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "GSAP",
-        "Accessibility"
-      ],
-      "prompt": "npm run build → out/ → GitHub Pages",
-      "promptNote": "The real build and deploy path.",
-      "summary": "A statically exported Next.js portfolio, with every fact in one data file, pre-rendered sections, scroll-driven motion and a light and dark theme. Built AI-assisted with Claude Code, and reviewed before it shipped.",
-      "caseStudy": {
-        "problem": "I had no website to show my work and profile.",
-        "approach": "Kept every fact in one data file, built the page from small components, and pre-rendered it to static files, so nothing has to run on a server.",
-        "architecture": "Next.js static export served from GitHub Pages under a base path. Motion runs on GSAP and Lenis with a canvas network in the hero, and a keyword chat answers from the same data file.",
-        "outcome": "Lighthouse 95+ on the live site, WCAG AA contrast, and a still fallback for every animation when the visitor prefers reduced motion."
-      },
-      "links": {
-        "repo": "https://github.com/itshashi7/hashi-portfolio",
-        "demo": "https://itshashi7.github.io/hashi-portfolio/"
-      }
     },
     {
       "id": "wikipedia-summarizer",
