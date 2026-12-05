@@ -3,6 +3,24 @@
 type Node = { label: string; side?: string[]; accent?: boolean };
 
 export const SCHEMATICS: Record<string, { title: string; nodes: Node[]; loop?: string }> = {
+  tillscope: {
+    title: "One bill, four views",
+    nodes: [
+      { label: "Counter billing", side: ["receipt"], accent: true },
+      { label: "Outlet manager" },
+      { label: "Franchise owner" },
+      { label: "HQ · every outlet", side: ["charts"] },
+    ],
+  },
+  portfolio: {
+    title: "Data in, static site out",
+    nodes: [
+      { label: "profile.json" },
+      { label: "Components", side: ["GSAP · Lenis"] },
+      { label: "Static build", accent: true },
+      { label: "GitHub Pages" },
+    ],
+  },
   "izo-multi-cloud-connect": {
     title: "Layered Spring Boot service",
     nodes: [

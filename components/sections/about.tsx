@@ -30,8 +30,8 @@ export function About() {
         </h2>
         <div className="lg:col-span-8">
           <p data-reveal className="text-lead text-ink measure">
-            I&apos;m Hashim. I build the backend behind IZO Multi Cloud Connect at Tata Communications: the quiet machinery that connects
-            enterprise networks to AWS, Azure and GCP.
+            I&apos;m Hashim, a full-stack developer. At Tata Communications I build the backend behind IZO Multi Cloud Connect. On my own I
+            design and ship whole products, like TillScope, from the database to the last button.
           </p>
           <div data-reveal>
             <Disclosure label="A little more" openLabel="That's enough" className="mt-8">

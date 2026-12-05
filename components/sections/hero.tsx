@@ -12,21 +12,21 @@ import { gsap, useGSAP, useReducedMotion, MOTION_OK } from "@/lib/motion";
 import { cubic, distance, dur, gsapEase, ms, stagger } from "@/lib/tokens";
 import { mailto, profile, resumeHref } from "@/lib/profile";
 
-const TITLES = ["Backend Engineer", "Java & Spring Boot Developer", "Multi-Cloud Builder", "AI-Assisted Builder"];
+const TITLES = ["Full-stack Developer", "Java & Spring Boot Developer", "React & TypeScript Builder", "AI-Assisted Builder"];
 
 const exp = profile.experience[0];
 const INTRO = [
   {
     label: `Hi, I'm ${profile.person.shortName}.`,
-    body: `${profile.person.title} at ${exp.company.replace(" Ltd", "")}, ${profile.person.yearsExperience} years.`,
+    body: `${profile.person.title}. Backend engineer at ${exp.company.replace(" Ltd", "")} for ${profile.person.yearsExperience} years.`,
   },
   {
-    label: "I build cloud-native backend services.",
-    body: "REST APIs, service-to-service integrations and event-driven processing for an enterprise multi-cloud networking platform.",
+    label: "I build products end to end.",
+    body: "Design, database, APIs and the screen people actually tap, deployed live.",
   },
   {
-    label: "Mostly the parts nobody sees.",
-    body: "Java, Spring Boot, RabbitMQ, PostgreSQL and Redis, running across AWS, Azure and GCP.",
+    label: "Both sides of the screen.",
+    body: "React, TypeScript and Tailwind in front. Java, Spring Boot, RabbitMQ, PostgreSQL and Redis behind.",
   },
 ];
 

@@ -33,7 +33,7 @@ const INTENTS: Intent[] = [
     id: "stack",
     keys: ["stack", "tech", "technolog", "skill", "programming", "java", "spring", "framework", "database", "tools", "what do you use"],
     answer: () => ({
-      text: `Backend: ${group("Programming Languages")}; ${group("Backend & APIs")}. Messaging: RabbitMQ. Data: ${group("Databases")}. Cloud: ${group("Cloud & Containers")}. Quality and delivery: JUnit, Mockito, SonarQube, Jenkins, Git, GitLab, Maven.`,
+      text: `Frontend: ${group("Frontend")}, in TypeScript. Backend: ${group("Programming Languages")}; ${group("Backend & APIs")}. Messaging: RabbitMQ. Data: ${group("Databases")}. Cloud: ${group("Cloud & Containers")}. Quality and delivery: JUnit, Mockito, SonarQube, Jenkins, Git, GitLab, Maven.`,
       links: [{ label: "See the full stack", href: "#stack" }],
     }),
   },
@@ -49,7 +49,7 @@ const INTENTS: Intent[] = [
   },
   {
     id: "projects",
-    keys: ["project", "wikipedia", "summar", "rag", "mcp", "portfolio", "side"],
+    keys: ["project", "wikipedia", "summar", "rag", "mcp", "portfolio", "side", "tillscope", "billing", "salon", "frontend", "react", "full-stack", "fullstack", "full stack"],
     answer: () => ({
       text: `Besides IZO: ${projects
         .filter((p) => p.id !== "izo-multi-cloud-connect")

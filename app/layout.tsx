@@ -19,7 +19,7 @@ const jetbrains = JetBrains_Mono({
 
 const title = `${profile.person.name} — ${profile.person.title}`;
 const description =
-  "Backend engineer building Java and Spring Boot microservices, event-driven RabbitMQ integrations and Redis-backed APIs across AWS, Azure and GCP at Tata Communications. Open to remote roles and relocation to the UAE or Saudi Arabia.";
+  "Full-stack developer: React, TypeScript and Tailwind products like TillScope, a billing and analytics app for salon chains, and Java and Spring Boot microservices across AWS, Azure and GCP at Tata Communications. Open to remote roles and relocation to the UAE or Saudi Arabia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_URL}/`),
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   description,
   applicationName: "Hashim Khan N",
   authors: [{ name: profile.person.name, url: profile.links.github }],
-  keywords: ["Backend Engineer", "Java", "Spring Boot", "Microservices", "RabbitMQ", "Redis", "PostgreSQL", "AWS", "Azure", "GCP", "Dubai", "Saudi Arabia", "Remote"],
+  keywords: ["Full-stack Developer", "React", "TypeScript", "Next.js", "Tailwind CSS", "Backend Engineer", "Java", "Spring Boot", "Microservices", "RabbitMQ", "Redis", "PostgreSQL", "AWS", "Azure", "GCP", "Dubai", "Saudi Arabia", "Remote"],
   alternates: { canonical: `${SITE_URL}/` },
   openGraph: {
     type: "profile",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     firstName: "Hashim",
     lastName: "Khan N",
-    images: [{ url: `${SITE_URL}/og.png`, width: 1200, height: 630, alt: "Hashim Khan N — Software Engineer, Backend" }],
+    images: [{ url: `${SITE_URL}/og.png`, width: 1200, height: 630, alt: "Hashim Khan N — Full-stack Developer" }],
   },
   twitter: { card: "summary_large_image", title, description, images: [`${SITE_URL}/og.png`] },
   robots: { index: true, follow: true },

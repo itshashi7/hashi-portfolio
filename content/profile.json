@@ -3,11 +3,11 @@
   "person": {
     "name": "Hashim Khan N",
     "shortName": "Hashim",
-    "title": "Software Engineer – Backend",
+    "title": "Full-stack Developer",
     "location": "India",
     "availability": "Open to remote work",
     "yearsExperience": "2+",
-    "summary": "Software Engineer with 2+ years of experience building cloud-native backend services, REST APIs, and event-driven integrations for an enterprise multi-cloud networking platform. Hands-on with Java, Spring Boot, and Python, asynchronous processing with RabbitMQ, and PostgreSQL, MySQL, and Redis, running across AWS, Azure, and GCP. Owns scoped features from implementation through automated testing and CI/CD deployment, and debugs issues methodically down to their root cause.",
+    "summary": "Full-stack developer who designs and builds web products end to end, from the database and APIs to the interface, in React, TypeScript and Tailwind on the front and Java and Spring Boot behind. 2+ years of experience building cloud-native backend services, REST APIs, and event-driven integrations for an enterprise multi-cloud networking platform. Hands-on with Java, Spring Boot, and Python, asynchronous processing with RabbitMQ, and PostgreSQL, MySQL, and Redis, running across AWS, Azure, and GCP. Owns scoped features from implementation through automated testing and CI/CD deployment, and debugs issues methodically down to their root cause.",
     "aiSummary": "Uses AI-assisted development extensively – GitHub Copilot (Agent mode, multiple models) and Claude Code – for implementation, testing, and debugging, with hands-on experience building RAG pipelines and setting up MCP servers for AI agents.",
     "languages": {
       "source": "brief",
@@ -66,6 +66,39 @@
   ],
   "projects": [
     {
+      "id": "tillscope",
+      "source": "Hashim, 2026-12-05 (not on the CV)",
+      "title": "TillScope",
+      "headline": "Billing and analytics for salon chains, from one counter up to head office.",
+      "type": "Product · live prototype",
+      "year": "2026",
+      "role": "Design and full-stack development",
+      "categories": [
+        "Full-stack",
+        "Frontend"
+      ],
+      "tags": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "RBAC",
+        "Charts",
+        "Responsive"
+      ],
+      "prompt": "cashier → bill → receipt → HQ",
+      "promptNote": "Illustrative flow through the live demo.",
+      "summary": "A billing and analytics web app for salon chains, with a fast counter billing screen, receipts, charts and a separate dashboard for each role: cashier, outlet manager, franchise owner and HQ. Fully responsive on any screen size.",
+      "caseStudy": {
+        "problem": "A salon chain bills at many counters, but managers, franchise owners and head office each need the numbers for their own slice of the chain.",
+        "approach": "Designed and built it end to end: a billing screen fast enough for a queue at the counter, then role-based dashboards that roll the same sales up the chain.",
+        "architecture": "React, TypeScript and Tailwind interface with role-based access. Each role sees only its scope: one counter, one outlet, one franchise's outlets, or every outlet. Deployed live on Railway.",
+        "outcome": "A working live demo with one-click sign-in for every role, so anyone can try each view on demo data."
+      },
+      "links": {
+        "demo": "https://tillscope.up.railway.app"
+      }
+    },
+    {
       "id": "izo-multi-cloud-connect",
       "title": "IZO Multi Cloud Connect",
       "headline": "Backend services that connect enterprise infrastructure securely to AWS, Azure and GCP.",
@@ -96,6 +129,39 @@
         "outcome": "Event-driven processing decoupled services and improved resilience under load. TODO: add a measurable outcome you can share publicly (none is on the CV)."
       },
       "links": {}
+    },
+    {
+      "id": "portfolio",
+      "source": "Hashim, 2026-12-05 (not on the CV)",
+      "title": "This portfolio",
+      "headline": "An interactive site with animated demos, filters, light and dark mode, built to stay smooth and accessible.",
+      "type": "Personal project",
+      "year": "2026",
+      "role": "Design and development",
+      "categories": [
+        "Frontend"
+      ],
+      "tags": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "GSAP",
+        "Accessibility"
+      ],
+      "prompt": "npm run build → out/ → GitHub Pages",
+      "promptNote": "The real build and deploy path.",
+      "summary": "A statically exported Next.js portfolio, with every fact in one data file, pre-rendered sections, scroll-driven motion and a light and dark theme. Built AI-assisted with Claude Code, and reviewed before it shipped.",
+      "caseStudy": {
+        "problem": "I had no website to show my work and profile.",
+        "approach": "Kept every fact in one data file, built the page from small components, and pre-rendered it to static files, so nothing has to run on a server.",
+        "architecture": "Next.js static export served from GitHub Pages under a base path. Motion runs on GSAP and Lenis with a canvas network in the hero, and a keyword chat answers from the same data file.",
+        "outcome": "Lighthouse 95+ on the live site, WCAG AA contrast, and a still fallback for every animation when the visitor prefers reduced motion."
+      },
+      "links": {
+        "repo": "https://github.com/itshashi7/hashi-portfolio",
+        "demo": "https://itshashi7.github.io/hashi-portfolio/"
+      }
     },
     {
       "id": "wikipedia-summarizer",
@@ -193,10 +259,22 @@
       "group": "Programming Languages",
       "items": [
         "Java",
+        "TypeScript",
         "Python",
         "SQL",
         "C",
         "C++"
+      ]
+    },
+    {
+      "group": "Frontend",
+      "source": "Hashim, 2026-12-05 (not on the CV)",
+      "items": [
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "Responsive design",
+        "Accessibility"
       ]
     },
     {
@@ -279,6 +357,10 @@
   "stackLogos": [
     "Java",
     "Spring Boot",
+    "React",
+    "TypeScript",
+    "Next.js",
+    "Tailwind CSS",
     "Python",
     "PostgreSQL",
     "MySQL",

@@ -23,7 +23,7 @@ const Footer = dynamic(() => import("@/components/sections/footer").then((m) => 
 // Band copy comes from the CV.
 const BAND_ROWS = [
   {
-    items: ["Java", "Spring Boot", "Microservices", "RabbitMQ", "Redis", "PostgreSQL", "Docker", "AWS, Azure, GCP"],
+    items: ["React", "TypeScript", "Java", "Spring Boot", "Microservices", "RabbitMQ", "Redis", "PostgreSQL", "Docker", "AWS, Azure, GCP"],
     dir: 1 as const,
   },
 ];

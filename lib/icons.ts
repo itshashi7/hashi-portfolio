@@ -12,14 +12,18 @@ import {
   siJira,
   siJunit5,
   siMysql,
+  siNextdotjs,
   siOpenjdk,
   siPostgresql,
   siPostman,
   siPython,
   siRabbitmq,
+  siReact,
   siRedis,
   siSonarqubeserver,
   siSpringboot,
+  siTailwindcss,
+  siTypescript,
 } from "simple-icons";
 
 export type Mark = {
@@ -42,6 +46,10 @@ const m = (name: string, icon?: { path: string; hex: string }, note?: string): M
 export const marks: Record<string, Mark> = {
   Java: m("Java", siOpenjdk, "OpenJDK mark"),
   "Spring Boot": m("Spring Boot", siSpringboot),
+  React: m("React", siReact),
+  TypeScript: m("TypeScript", siTypescript),
+  "Next.js": m("Next.js", siNextdotjs),
+  "Tailwind CSS": m("Tailwind CSS", siTailwindcss),
   Python: m("Python", siPython),
   PostgreSQL: m("PostgreSQL", siPostgresql),
   MySQL: m("MySQL", siMysql),
